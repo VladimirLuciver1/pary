@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Пары</string>
+    <string name="widget_name">Пары — сейчас</string>
+    <string name="widget_desc">Текущая пара, отсчёт до перемены и расписание на день</string>
+</resources>
